@@ -1,0 +1,14 @@
+{
+  "ModelJson": {
+    "Modelkey": "Et4800",
+    "EnableBlend": true,
+    "EnableAlphaTest": false,
+    "AlphaValue": 0.0,
+    "PmdList": [
+      {
+        "Key": "etcmodel\\",
+        "Value": "Et4800.pmd"
+      }
+    ]
+  }
+}

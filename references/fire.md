@@ -1,0 +1,4 @@
+# Fire lights
+Superseded by game_calibration.md (real game medians). Current relit.FIRE values: candle (254,219,173) r2200 i1.3 flick 10 mask 0x53 lift 300; candle_a (255,195,120) r4500 i1.4 steady mask 0x12; oil_lamp (233,206,157) r5900 i2.4 flick 13 lift -360; torch (255,195,135) r4500 i1.0 flick 10 lift 220; torch_b (255,203,158) r4000 i1.2 flick 11 lift 400; fireplace (225,198,150) r8700 i0.9 flick 14; campfire (240,182,135) r19500 i0.9 flick 10; match (207,182,125) r1250 i1.5 flick 12; lamp (166,156,121) r5200 i1.0 steady; lamp_big r6000 i4.8.
+Real candles are mostly STEADY in the original game; relit gives them flicker 10 because users asked for fire motion (--flicker steady for the original look). Words: size x0.5/0.7/1/1.5/2.2 (radius), strength x0.6/1/1.6/2.4 (intensity), flicker x0/0.5/1/2 (amount, max 127), warmth lowers G/B.
+Flicker mechanics (game logic): every tick random [-amount, amount) added to R,G,B, clamped.

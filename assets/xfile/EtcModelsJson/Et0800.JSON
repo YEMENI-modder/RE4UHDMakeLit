@@ -1,0 +1,22 @@
+{
+  "ModelJson": {
+    "Modelkey": "Et0800",
+    "EnableBlend": false,
+    "EnableAlphaTest": false,
+    "AlphaValue": 0.0,
+    "PmdList": [
+      {
+        "Key": "etcmodel\\",
+        "Value": "Et0800.pmd"
+      }
+    ],
+    "FixPmds": [
+      {
+        "Key": "Et0800.pmd",
+        "Rotation": "[-1.91965,0.0,0.0]",
+        "Position": "[0.0,0.0,0.0]",
+        "Scale": "[1.0,1.0,1.0]"
+      }
+    ]
+  }
+}
